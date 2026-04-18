@@ -1,0 +1,28 @@
+{
+  "name": "alpha-bot",
+  "version": "2.0.0",
+  "description": "AI-powered crypto trading terminal",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js",
+    "db:migrate": "node scripts/migrate.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.24.0",
+    "@fastify/cors": "^9.0.1",
+    "@fastify/static": "^7.0.4",
+    "@fastify/websocket": "^8.3.1",
+    "ccxt": "^4.3.0",
+    "dotenv": "^16.4.5",
+    "fastify": "^4.27.0",
+    "ioredis": "^5.3.2",
+    "node-cron": "^3.0.3",
+    "pg": "^8.11.5",
+    "technicalindicators": "^3.1.0",
+    "ws": "^8.17.0"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
